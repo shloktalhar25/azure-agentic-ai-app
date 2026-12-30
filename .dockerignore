@@ -1,0 +1,26 @@
+# Git
+.git/
+
+# Python virtual environments
+venv/
+**/venv/
+__pycache__/
+**/__pycache__/
+*.pyc
+
+# Node dependencies and build output
+node_modules/
+**/node_modules/
+dist/
+**/dist/
+
+# Environment secrets
+.env
+**/.env
+
+# Test and editor files
+.pytest_cache/
+.vscode/
+
+# Local conversation data
+backend/app/data/conversations.json
